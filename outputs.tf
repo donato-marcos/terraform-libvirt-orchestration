@@ -39,7 +39,7 @@ output "provisioned_vms" {
         for disk in vm_config.disks : {
           size_gb  = disk.size_gb
           bootable = try(disk.bootable, false)
-          vol_name = "${vm_name}-${disk.name}"  # nome do volume real
+          vol_name = "${vm_name}-${disk.name}" # nome do volume real
         }
       ]
 
